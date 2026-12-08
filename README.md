@@ -1,5 +1,10 @@
 # QuizForge Live
 
+> **Part 2 of 3 in a series.** This repo is the GenAI Works Open Agent
+> Hackathon 2026 stop. It grew out of `quizforge` (v1, Build With AI:
+> Basics) and was ported to Mozilla's gateway as `quizforge-otari`. Same
+> study-companion core, three contests, three repos.
+
 **GenAI Works Open Agent Hackathon 2026 — Wildcard [Tinkerer] entry** by David Scott Cain (solo, team HackOS).
 
 QuizForge (v1, submitted to Build With AI: Basics) forged one quiz and stopped. **QuizForge Live turns it into a live study agent**: plan the round, generate the questions, grade the answers, adapt the next round — running on **NVIDIA Nemotron**, with the learner's state carried between rounds by the **Meterless Markovian Engine**, the study corpus behind the **Zetaris** AI Data Harness, and every model call metered as inspectable JSONL evidence.
